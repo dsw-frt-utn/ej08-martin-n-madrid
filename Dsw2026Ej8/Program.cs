@@ -18,10 +18,25 @@ namespace Dsw2026Ej8
             Console.WriteLine("--- Problema 1 ---");
             Console.WriteLine(etiqueta);*/
 
-            var prueba2 = new Problema2();
+            /*var prueba2 = new Problema2();
             Console.WriteLine("--- Problema 2 ---");
             Console.WriteLine(prueba2.CrearResumenVenta(101, "Monitor Gamer", 2, 1500));
-            Console.WriteLine(prueba2.CrearResumenVenta(102, "Mouse", 0, 500));
+            Console.WriteLine(prueba2.CrearResumenVenta(102, "Mouse", 0, 500));*/
+
+
+            /*var prueba3 = new Problema3();
+            var producto = new Product();
+            producto.setDescription("Original");
+
+            int numero = 10;
+
+            string resultado = prueba3.CompararCopias(numero, producto);
+
+            Console.WriteLine("--- Problema 3 ---");
+            Console.WriteLine($"Resultado método: {resultado}");
+            Console.WriteLine($"Numero: {numero}");
+            Console.WriteLine($"Descripcion de proucto: {producto.getDescription()}");*/
+
         }
     }
 }
