@@ -1,5 +1,6 @@
 ﻿using Dsw2026Ej8.Ejercicio01;
 using Dsw2026Ej8.Ejercicio02;
+using Dsw2026Ej8.Ejercicio04;
 
 namespace Dsw2026Ej8
 {
@@ -37,6 +38,10 @@ namespace Dsw2026Ej8
             Console.WriteLine($"Numero: {numero}");
             Console.WriteLine($"Descripcion de proucto: {producto.getDescription()}");*/
 
+            /*var prueba4 = new Problema4();
+            Console.WriteLine(prueba4.CalcularPromedio(10, 5, null));
+            Console.WriteLine(prueba4.CalcularPromedio(null, 5, null));
+            Console.WriteLine(prueba4.CalcularPromedio(null, null, null));*/
         }
     }
 }
