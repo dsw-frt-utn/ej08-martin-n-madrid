@@ -1,4 +1,5 @@
 ﻿using Dsw2026Ej8.Ejercicio01;
+using Dsw2026Ej8.Ejercicio02;
 
 namespace Dsw2026Ej8
 {
@@ -16,6 +17,11 @@ namespace Dsw2026Ej8
 
             Console.WriteLine("--- Problema 1 ---");
             Console.WriteLine(etiqueta);*/
+
+            var prueba2 = new Problema2();
+            Console.WriteLine("--- Problema 2 ---");
+            Console.WriteLine(prueba2.CrearResumenVenta(101, "Monitor Gamer", 2, 1500));
+            Console.WriteLine(prueba2.CrearResumenVenta(102, "Mouse", 0, 500));
         }
     }
 }
