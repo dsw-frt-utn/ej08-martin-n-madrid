@@ -2,6 +2,7 @@
 using Dsw2026Ej8.Ejercicio02;
 using Dsw2026Ej8.Ejercicio04;
 using Dsw2026Ej8.Ejercicio05;
+using Dsw2026Ej8.Ejercicio06;
 
 namespace Dsw2026Ej8
 {
@@ -44,13 +45,16 @@ namespace Dsw2026Ej8
             Console.WriteLine(prueba4.CalcularPromedio(null, 5, null));
             Console.WriteLine(prueba4.CalcularPromedio(null, null, null));*/
 
-            var prueba5 = new Problema5();
+            /*var prueba5 = new Problema5();
 
             Sale calculo1 = new RetailSale(10, 100);
             Sale calculo2 = new WholesaleSale(10, 100);
 
             Console.WriteLine(prueba5.ObtenerImporteFinal(calculo1));
-            Console.WriteLine(prueba5.ObtenerImporteFinal(calculo2));
+            Console.WriteLine(prueba5.ObtenerImporteFinal(calculo2));*/
+
+            var prueba6 = new Problema6();
+            Console.WriteLine(prueba6.NormalizarCodigoProducto(" ab 123 x "));
         }
     }
 }
